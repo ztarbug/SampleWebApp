@@ -5,7 +5,7 @@
 	<groupId>de.starwit.auth</groupId>
 	<artifactId>SampleWebApp</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<packaging>war</packaging>
+	<packaging>jar</packaging>
 
 	<name>SampleWebApp</name>
 	<url>http://maven.apache.org</url>
@@ -22,18 +22,6 @@
 			<scope>test</scope>
 		</dependency>
 		<!-- Java EE 7 Full Platform JSR 342 -->
-		<dependency>
-			<groupId>javax</groupId>
-			<artifactId>javaee-api</artifactId>
-			<version>7.0</version>
-			<scope>provided</scope>
-		</dependency>
-		<dependency>
-			<groupId>de.starwit.auth</groupId>
-			<artifactId>UserData</artifactId>
-			<version>0.1</version>
-			<scope>compile</scope>
-		</dependency>		
 	</dependencies>
 	
 	<build>
